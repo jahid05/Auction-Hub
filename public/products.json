@@ -1,0 +1,74 @@
+[
+  {
+    "id": 101,
+    "title": "Vintage Rolex Submariner",
+    "description": "Classic men’s diving watch from the 1970s, serviced and in excellent working condition. Comes with original box and paperwork.",
+    "price": 1250,
+    "timeLeft": "5 Days left",
+    "bidsCount": 42,
+    "image": "https://i.ibb.co.com/sdWLCdG7/1.jpg"
+  },
+  {
+    "id": 102,
+    "title": "MacBook Pro 16-inch (2023) - Space Gray",
+    "description": "Like-new MacBook Pro 16\" with M2 Pro, 32GB RAM, 1TB SSD. Lightly used, includes charger and protective sleeve.",
+    "price": 1850,
+    "timeLeft": "3 Days left",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/VcsS6Bt6/8.jpg"
+  },
+  {
+    "id": 103,
+    "title": "Signed Football (Manchester United)",
+    "description": "Official match ball signed by the 2021-2022 first team. Certificate of authenticity included.",
+    "price": 450,
+    "timeLeft": "1 Days left",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co.com/pvY3Xwh9/7.jpg"
+  },
+  {
+    "id": 104,
+    "title": "Antique Persian Rug (8x10 ft)",
+    "description": "Handwoven Persian rug with floral motifs. Minor wear consistent with age; a beautiful statement piece.",
+    "price": 220,
+    "timeLeft": "6 Days left",
+    "bidsCount": 5,
+    "image": "https://i.ibb.co.com/Nd3YDXm3/3.jpg"
+  },
+  {
+    "id": 105,
+    "title": "Sony A7 IV Mirrorless Camera",
+    "description": "Body only. Excellent condition, shutter count low. Includes original box and strap.",
+    "price": 1299,
+    "timeLeft": "7 Days left",
+    "bidsCount": 27,
+    "image": "https://i.ibb.co.com/rfcLpYMs/6.jpg"
+  },
+  {
+    "id": 106,
+    "title": "LEGO Star Wars Millennium Falcon (Collector)",
+    "description": "Limited collector’s edition, unopened box. Perfect for display or gifting to fans.",
+    "price": 349,
+    "timeLeft": "2 Days left",
+    "bidsCount": 34,
+    "image": "https://i.ibb.co.com/6RmRVcY2/4.jpg"
+  },
+  {
+    "id": 107,
+    "title": "Electric Mountain Bike - Model X",
+    "description": "Hardtail e-MTB with 750W motor, hydraulic disc brakes, 120mm suspension. One-year-old, well maintained.",
+    "price": 999,
+    "timeLeft": "4 Days left",
+    "bidsCount": 11,
+    "image": "https://i.ibb.co.com/HLZvK54g/5.jpg"
+  },
+  {
+    "id": 108,
+    "title": "Limited Edition Sneakers - Size 10",
+    "description": "Rare collab release, size 10 US. Worn once for photos; includes original box and tags.",
+    "price": 260,
+    "timeLeft": "5 Days left",
+    "bidsCount": 73,
+    "image": "https://i.ibb.co.com/MDgmJ3kY/2.jpg"
+  }
+]
